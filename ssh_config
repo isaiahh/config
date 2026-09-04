@@ -1,0 +1,25 @@
+#SecurityKeyProvider  /opt/homebrew/Cellar/libsk-libfido2/9.7p1_1/libexec/libsk-libfido2.dylib
+
+Host github.com
+User isaiahh
+#IdentityFile ~/.ssh/github.key
+IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+
+
+Host *
+IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+
+Host dev
+User ec2-user
+Hostname 54.90.235.40 
+IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+
+Host sandbox
+User ec2-user
+Hostname 44.204.31.4
+IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+
+Host prod
+User ec2-user
+Hostname 54.167.135.28 
+IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
