@@ -1,3 +1,7 @@
+# Enabled zsh advanced autocompletion which is disabled by default for backwards compatibility
+autoload -Uz compinit
+compinit
+
 # variables for brew openssl
 export PATH="/opt/homebrew/opt/openssl@1.1/bin:$PATH"
 export LDFLAGS="-L/opt/homebrew/opt/openssl@1.1/lib"
